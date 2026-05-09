@@ -1,0 +1,28 @@
+{
+  "name": "sys-dashboard",
+  "version": "1.0.0",
+  "description": "A high-quality, professional Node.js system dashboard CLI tool.",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "sys-dashboard": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "dashboard",
+    "system",
+    "monitor",
+    "blessed",
+    "cli",
+    "os"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "blessed-contrib": "^4.11.0"
+  }
+}
