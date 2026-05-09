@@ -1,8 +1,8 @@
-# Sys-Dashboard
+# Sys-Info
 
-Sys-Dashboard is a professional, modular Node.js CLI (Command Line Interface) application that monitors your system resources (CPU, RAM, Uptime) and displays them in a "Hacker-style" terminal dashboard. It also persists historical data in a zero-dependency JSON database.
+Sys-Info is a professional, modular Node.js CLI (Command Line Interface) application that monitors your system resources (CPU, RAM, Uptime) and displays them in a "Hacker-style" terminal dashboard. It also persists historical data in a zero-dependency JSON database.
 
-![Sys-Dashboard Screenshot](./image.png)
+![Sys-Info Screenshot](./image.png)
 
 ## Features
 
@@ -36,7 +36,7 @@ sys-dashboard
 ```
 
 ### 2. Using Alongside Your Own Projects (Monitoring)
-Sys-Dashboard monitors **OS-level statistics** (the entire computer's CPU and RAM), not just a single Node process. 
+Sys-Info monitors **OS-level statistics** (the entire computer's CPU and RAM), not just a single Node process. 
 If you are developing your own web server or app and want to see how much system strain your project is causing, **you don't need to inject this into your code.** 
 
 **Simply open a second terminal window** and run `sys-dashboard` while your project runs in the first terminal. You will instantly see the impact your project has on the overall system CPU and Memory.
